@@ -1,0 +1,453 @@
+.resume-container {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+}
+
+.resume-container .row {
+    min-height: 100%;
+}
+
+.contact-info {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: #1a1c33;
+    padding: 28px 24px;
+    min-height: 100%;
+}
+
+.contact-info h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    font-size: 18px;
+    border-bottom: 2px solid #c09f42;
+    padding-bottom: 10px;
+}
+
+.profile-section {
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #c09f42;
+}
+
+.contact-details {
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.contact-icon {
+    margin-right: 10px;
+    font-size: 18px;
+    min-width: 25px;
+}
+
+.contact-item p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.contact-item a {
+    color: #0a66c2;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.contact-item a:hover {
+    color: #004c99;
+}
+
+.languages {
+    margin-bottom: 20px;
+}
+
+.language-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding: 8px;
+    background-color: rgba(192, 159, 66, 0.1);
+    border-radius: 5px;
+}
+
+.language-tag {
+    font-weight: 500;
+}
+
+.language-level {
+    background-color: #c09f42;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+}
+
+.soft-skills {
+    margin-bottom: 20px;
+}
+
+.soft-skills ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.soft-skills li {
+    padding: 8px;
+    margin-bottom: 5px;
+    background-color: rgba(192, 159, 66, 0.15);
+    border-left: 3px solid #c09f42;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.Hobbies {
+    margin-bottom: 20px;
+}
+
+.hobby-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.hobby-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(192, 159, 66, 0.2);
+    color: #c09f42;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1.5px solid #c09f42;
+    transition: all 0.3s ease;
+}
+
+.hobby-badge:hover {
+    background-color: #c09f42;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.hobby-badge i {
+    font-size: 13px;
+}
+
+.main-contents {
+    padding: 25px 28px 25px 25px;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+.main-contents h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1c33;
+    border-bottom: 2px solid #c09f42;
+    padding-bottom: 10px;
+}
+
+.summary {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.summary p {
+    font-size: 15px;
+    color: #333;
+    text-align: justify;
+}
+
+.skills {
+    margin-bottom: 20px;
+}
+
+.education {
+    margin-bottom: 20px;
+}
+
+.education p {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.education strong {
+    color: #1a1c33;
+    font-size: 15px;
+}
+
+.certification {
+    margin-bottom: 20px;
+    padding-right: 12px;
+}
+
+.cert-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+    max-width: calc(100% - 12px);
+}
+
+.cert-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 12px 16px;
+    background-color: #1a1c33;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cert-btn:hover {
+    background-color: #282c44;
+    border-color: #c09f42;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cert-label {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.cert-link-text {
+    font-size: 12px;
+    color: #c09f42;
+    text-decoration: underline;
+}
+
+.download-btn {
+    margin-top: 18px;
+    padding: 10px 18px;
+    background-color: #c09f42;
+    color: #1a1c33;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.download-btn:hover {
+    background-color: #b08c37;
+}
+
+.download-wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 18px 0 30px;
+}
+
+@media print {
+    .download-wrapper,
+    .download-btn {
+        display: none;
+    }
+
+    @page {
+        size: A4 portrait;
+        margin: 12mm;
+    }
+
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        background: #fff;
+        color: #000;
+    }
+
+    .resume-container {
+        width: auto !important;
+        max-width: 190mm !important;
+        min-height: auto;
+        margin: 0 auto;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        background: #fff;
+    }
+
+    .resume-container .row {
+        display: flex;
+        flex-wrap: nowrap;
+        min-height: auto;
+    }
+
+    .contact-info {
+        width: 34% !important;
+        min-height: auto;
+        padding: 28px 24px;
+        background-color: #1a1c33;
+    }
+
+    .main-contents {
+        width: 66% !important;
+        padding: 25px 28px 25px 25px;
+    }
+
+    .resume-container *,
+    .resume-container *::before,
+    .resume-container *::after {
+        box-shadow: none !important;
+    }
+
+    .contact-info h3,
+    .languages h3,
+    .soft-skills h3,
+    .Projects h3 {
+        color: #fff;
+    }
+
+    .contact-item p,
+    .contact-item a,
+    .language-item,
+    .soft-skills li {
+        color: #fff;
+    }
+
+    .contact-info,
+    .skill-badge,
+    .cert-btn {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .contact-info {
+        background-color: #1a1c33;
+    }
+
+    .skill-badge {
+        background-color: #c09f42 !important;
+        color: #ffffff !important;
+        border-color: #c09f42 !important;
+    }
+
+    .cert-btn {
+        background-color: #1a1c33 !important;
+        color: #ffffff !important;
+    }
+
+    .cert-btn .cert-label,
+    .cert-btn .cert-link-text {
+        color: #ffffff !important;
+    }
+
+    .contact-item a {
+        text-decoration: underline;
+    }
+
+    .resume-container a {
+        color: #0a66c2 !important;
+        text-decoration: underline;
+    }
+
+    .contact-item a {
+        color: #0a66c2 !important;
+    }
+
+    .cert-btn,
+    .project-item {
+        break-inside: avoid;
+    }
+
+    .cert-btn {
+        page-break-inside: avoid;
+    }
+}
+
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.skill-badge {
+    display: inline-block;
+    background-color: #c09f42;
+    color: #ffffff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 15px;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.project-items {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.project-item {
+    background-color: #faf7f2;
+    color: #1a1c33;
+    padding: 12px 14px;
+    border-left: 4px solid #c09f42;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-item strong {
+    display: block;
+    margin: 0;
+    font-size: 14px;
+    color: #1a1c33;
+}
+
+.project-item a {
+    color: #c09f42;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.project-item:hover {
+    background-color: #f3ede5;
+    transform: translateY(-1px);
+}
